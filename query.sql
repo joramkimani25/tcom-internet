@@ -1,0 +1,1 @@
+SELECT pppoe_username,name,status,wifi_ssid,speed_profile FROM onu_devices WHERE pppoe_username LIKE '%joram%'; SELECT status,COUNT(*) as cnt FROM onu_devices GROUP BY status ORDER BY cnt DESC LIMIT 5;

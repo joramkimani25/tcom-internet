@@ -1,0 +1,159 @@
+================================================================================
+                    TONYCOMM GROUP LTD
+              CUSTOMER STATEMENT OF ACCOUNT
+================================================================================
+
+Company Details:
+TONYCOMM GROUP LTD
+P.O Box 441-20100, NAKURU, KENYA
+Email: tonycommgroupltd@gmail.com
+Phone: +254 110 345 166
+Website: www.tonycommgroupltd.com
+
+================================================================================
+CUSTOMER INFORMATION
+================================================================================
+
+Customer Name:     Comfort Njeri
+Customer ID:       7057
+Phone Number:      0742102447
+Address:           Sita teachers
+Service ID:        5789
+Mikrotik Name:     comfortnjeri
+Plan:              Monthly (KSh 1,500/month)
+Status:            Active
+
+================================================================================
+STATEMENT PERIOD
+================================================================================
+
+Statement Generated: January 07, 2026
+Period Covered:     October 27, 2024 to December 27, 2025
+Statement ID:       STMT-7057-20260107-ABC123
+
+================================================================================
+OPENING BALANCE
+================================================================================
+
+Balance Brought Forward:     KSh 0.00
+
+================================================================================
+TRANSACTION HISTORY
+================================================================================
+
+Date        Description                    Reference      Debit      Credit     Balance
+--------------------------------------------------------------------------------
+2024-10-27  General Payment                 PAY-7588       -         500.00     500.00
+2024-10-27  General Payment                 PAY-7589       -       2,500.00   3,000.00
+2025-06-25  Invoice #22821 - comfortnjeri  INV-22821   3,500.00      -          -500.00
+2025-06-25  Payment for Invoice #22821     TFP9BDKZS7      -       3,500.00   3,000.00
+2025-07-22  Invoice #24922 - comfortnjeri   INV-24922   1,500.00      -         1,500.00
+2025-07-25  Payment for Invoice #24922     TGP1F55GHX      -       1,500.00   3,000.00
+2025-08-22  Invoice #27291 - comfortnjeri  INV-27291   1,500.00      -         1,500.00
+2025-08-25  Payment for Invoice #27291     THP1XJZ8XN      -       1,500.00   3,000.00
+2025-09-22  Invoice #29834 - comfortnjeri  INV-29834   1,500.00      -         1,500.00
+2025-09-25  Payment for Invoice #29834      TIP2G5N87R      -       1,500.00   3,000.00
+2025-10-22  Invoice #32421 - comfortnjeri  INV-32421   1,500.00      -         1,500.00
+2025-10-25  Payment for Invoice #32421      TJP2G8FCZ0      -       1,500.00   3,000.00
+2025-11-22  Invoice #35150 - comfortnjeri  INV-35150   1,500.00      -         1,500.00
+2025-11-25  Payment for Invoice #35150      TKP2GB5FX4      -       1,500.00   3,000.00
+2025-12-23  Invoice #37956 - comfortnjeri  INV-37956   1,500.00      -         1,500.00
+2025-12-27  Payment for Invoice #37956      TLR2G269KT      -       1,500.00   3,000.00
+--------------------------------------------------------------------------------
+
+================================================================================
+PERIOD SUMMARY
+================================================================================
+
+Opening Balance:                    KSh      0.00
+Total Debits (Invoices):            KSh 12,500.00
+Total Credits (Payments):           KSh 15,000.00
+Net Movement:                       KSh  2,500.00
+Closing Balance:                    KSh  2,500.00 (CREDIT BALANCE)
+
+================================================================================
+PAYMENT DETAILS
+================================================================================
+
+All payments were made via M-Pesa to Paybill 4129711, Account: 0742102447
+
+Payment Transactions:
+- October 27, 2024: KSh 500.00 (Transaction: SJR4K2FTP8)
+- October 27, 2024: KSh 2,500.00 (Transaction: SJR6K2NTD4)
+- June 25, 2025: KSh 3,500.00 (Transaction: TFP9BDKZS7)
+- July 25, 2025: KSh 1,500.00 (Transaction: TGP1F55GHX)
+- August 25, 2025: KSh 1,500.00 (Transaction: THP1XJZ8XN)
+- September 25, 2025: KSh 1,500.00 (Transaction: TIP2G5N87R)
+- October 25, 2025: KSh 1,500.00 (Transaction: TJP2G8FCZ0)
+- November 25, 2025: KSh 1,500.00 (Transaction: TKP2GB5FX4)
+- December 27, 2025: KSh 1,500.00 (Transaction: TLR2G269KT)
+
+================================================================================
+INVOICE DETAILS
+================================================================================
+
+Invoice #22821 - June 25, 2025
+  Due Date: June 25, 2025
+  Amount: KSh 3,500.00
+  Status: Paid
+
+Invoice #24922 - July 22, 2025
+  Due Date: July 26, 2025
+  Amount: KSh 1,500.00
+  Status: Paid
+
+Invoice #27291 - August 22, 2025
+  Due Date: August 26, 2025
+  Amount: KSh 1,500.00
+  Status: Paid
+
+Invoice #29834 - September 22, 2025
+  Due Date: September 26, 2025
+  Amount: KSh 1,500.00
+  Status: Paid
+
+Invoice #32421 - October 22, 2025
+  Due Date: October 26, 2025
+  Amount: KSh 1,500.00
+  Status: Paid
+
+Invoice #35150 - November 22, 2025
+  Due Date: November 26, 2025
+  Amount: KSh 1,500.00
+  Status: Paid
+
+Invoice #37956 - December 23, 2025
+  Due Date: December 26, 2025
+  Amount: KSh 1,500.00
+  Status: Paid
+
+================================================================================
+NOTES
+================================================================================
+
+- This is a computer-generated statement and does not require a signature.
+- All amounts are in Kenyan Shillings (KES).
+- A positive balance indicates amount owed to TonyComm Group Ltd.
+- A negative balance (credit balance) indicates overpayment/credit available.
+- Your current credit balance of KSh 2,500.00 will be applied to future invoices.
+- For any queries regarding this statement, please contact us at:
+  Email: tonycommgroupltd@gmail.com
+  Phone: +254 110 345 166
+
+================================================================================
+STATEMENT VERIFICATION
+================================================================================
+
+Statement ID: STMT-7057-20260107-ABC123
+Generated: January 07, 2026
+Valid Until: January 07, 2027
+
+To verify this statement online, visit:
+https://portal.tonycommgroupltd.com/verify-statement.php?id=STMT-7057-20260107-ABC123
+
+================================================================================
+                    END OF STATEMENT
+================================================================================
+
+© 2026 TONYCOMM GROUP LTD. All rights reserved.
+

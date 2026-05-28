@@ -1,0 +1,17 @@
+[01-Oct-2025 12:02:25 UTC] Speed test save error: SQLSTATE[HY000]: General error: 1005 Can't create table `tonycommgroupltd_db`.`speed_tests` (errno: 150 "Foreign key constraint is incorrectly formed")
+[02-Oct-2025 05:33:11 UTC] Gemini API error: API request failed with status: 404
+[02-Oct-2025 05:33:56 UTC] Gemini API error: API request failed with status: 404
+[02-Oct-2025 05:34:17 UTC] Gemini API error: API request failed with status: 404
+[02-Oct-2025 05:34:29 UTC] Gemini API error: API request failed with status: 404
+[02-Oct-2025 05:34:43 UTC] Gemini API error: API request failed with status: 404
+[02-Oct-2025 05:34:52 UTC] Gemini API error: API request failed with status: 404
+[02-Oct-2025 05:51:47 UTC] Speed test save error: SQLSTATE[HY000]: General error: 1005 Can't create table `tonycommgroupltd_db`.`speed_tests` (errno: 150 "Foreign key constraint is incorrectly formed")
+[02-Oct-2025 06:11:12 UTC] Speed test save error: SQLSTATE[HY000]: General error: 1005 Can't create table `tonycommgroupltd_db`.`speed_tests` (errno: 150 "Foreign key constraint is incorrectly formed")
+[02-Oct-2025 06:11:41 UTC] Speed test save error: SQLSTATE[HY000]: General error: 1005 Can't create table `tonycommgroupltd_db`.`speed_tests` (errno: 150 "Foreign key constraint is incorrectly formed")
+[02-Oct-2025 06:29:04 UTC] Speed test save error: SQLSTATE[HY000]: General error: 1005 Can't create table `tonycommgroupltd_db`.`speed_tests` (errno: 150 "Foreign key constraint is incorrectly formed")
+[02-Oct-2025 06:30:15 UTC] Speed test save error: SQLSTATE[HY000]: General error: 1005 Can't create table `tonycommgroupltd_db`.`speed_tests` (errno: 150 "Foreign key constraint is incorrectly formed")
+[02-Oct-2025 06:31:03 UTC] Speed test save error: SQLSTATE[HY000]: General error: 1005 Can't create table `tonycommgroupltd_db`.`speed_tests` (errno: 150 "Foreign key constraint is incorrectly formed")
+[02-Oct-2025 06:31:44 UTC] Speed test save error: SQLSTATE[HY000]: General error: 1005 Can't create table `tonycommgroupltd_db`.`speed_tests` (errno: 150 "Foreign key constraint is incorrectly formed")
+[02-Oct-2025 06:32:57 UTC] Speed test save error: SQLSTATE[HY000]: General error: 1005 Can't create table `tonycommgroupltd_db`.`speed_tests` (errno: 150 "Foreign key constraint is incorrectly formed")
+[02-Oct-2025 06:34:20 UTC] Speed test save error: SQLSTATE[HY000]: General error: 1005 Can't create table `tonycommgroupltd_db`.`speed_tests` (errno: 150 "Foreign key constraint is incorrectly formed")
+[02-Oct-2025 06:36:01 UTC] Speed test save error: SQLSTATE[HY000]: General error: 1005 Can't create table `tonycommgroupltd_db`.`speed_tests` (errno: 150 "Foreign key constraint is incorrectly formed")

@@ -1,0 +1,22 @@
+CREATE TABLE IF NOT EXISTS bill_change_tracker (
+  id BIGINT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+  snapshot_date DATE NOT NULL,
+  customer_id BIGINT UNSIGNED NOT NULL,
+  customer_name VARCHAR(255),
+  phone VARCHAR(50),
+  service_id BIGINT UNSIGNED NOT NULL,
+  plan_name VARCHAR(255),
+  price DECIMAL(10,2),
+  original_bill_to DATETIME NOT NULL,
+  current_bill_to DATETIME,
+  status ENUM('expired', 'paid', 'pending') DEFAULT 'expired',
+  paid_at DATETIME NULL,
+  days_overdue INT DEFAULT 0,
+  new_expiry_date DATETIME NULL,
+  created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+  updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+  UNIQUE KEY unique_snapshot (snapshot_date, service_id),
+  INDEX idx_date (snapshot_date),
+  INDEX idx_status (status),
+  INDEX idx_customer (customer_id)
+);
